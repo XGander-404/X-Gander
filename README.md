@@ -67,3 +67,5 @@ Specializing in high-assurance privacy architectures on **stock, non-rooted Andr
 Open to security audits, mixnet architecture reviews, and private beta testing of privacy-enhancing technologies.
 
 * **GitHub:** [XGander-404](https://github.com)
+* **Telegram:** [X-Gander](https://X_Gander.t.me)
+* **Email:** `XGander404@gmail.com` · `XGS@keemail.me`
