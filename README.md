@@ -1,4 +1,4 @@
-# XGander Security Research
+# XGander Security 
 
 **Zero-Root Android Hardening · OPSEC & Network Architect (L3–L7) · Independent Security Researcher**
 
